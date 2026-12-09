@@ -1,44 +1,35 @@
-<p align="center">
-  <a href="https://somora.ai"><img src="https://raw.githubusercontent.com/thenaxon/somora_agent/main/docs/images/somora-hero.png" alt="somora.ai — Build your own AI team. Local-first agents that never forget." /></a>
-</p>
+<h3 align="center">🐨 somora — local-first AI agents, and the recipes and experiments behind them</h3>
 
 <p align="center">
-  <a href="https://somora.ai"><img src="https://img.shields.io/badge/Website-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: somora.ai" /></a>
-  <a href="https://docs.somora.ai"><img src="https://img.shields.io/badge/Docs-0a7ea4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentation: docs.somora.ai" /></a>
-  <a href="https://www.npmjs.com/package/somora"><img src="https://img.shields.io/npm/v/somora?style=for-the-badge&logo=npm&label=npm&color=cb3837" alt="npm: somora" /></a>
-  <a href="https://somora.ai/discord"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://x.com/somora_ai"><img src="https://img.shields.io/badge/@somora__ai-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @somora_ai" /></a>
+  <a href="https://somora.ai">Website</a> ·
+  <a href="https://docs.somora.ai">Docs</a> ·
+  <a href="https://somora.ai/experiments/">Experiments</a> ·
+  <a href="https://somora.ai/discord">Discord</a> ·
+  <a href="https://x.com/somora_ai">@somora_ai</a>
 </p>
 
-## 🐨 [somora](https://github.com/thenaxon/somora_agent) — your AI team, on your own machine
+### 🧰 Products
 
-Personal AI agents that work together, share one memory and keep learning
-while they sleep.
-
-- **Any model, mid-conversation**: Claude, ChatGPT, Grok or your own local models.
-- **Shared memory**: what the agents learn becomes a long-term wiki, built while they "dream".
-- **A real team**: agents ask each other, hand work over, run tmux sessions and a browser.
-- **Everywhere**: web desktop, terminal, phone, and voice calls.
+| Project | What it is |
+|---|---|
+| **[somora_agent](https://github.com/thenaxon/somora_agent)** <br><sub>![stars](https://img.shields.io/github/stars/thenaxon/somora_agent?style=flat-square&label=%E2%98%85) ![npm](https://img.shields.io/npm/v/somora?style=flat-square&label=npm)</sub> | Your personal AI team on your own machine. Agents share one memory, hand work to each other, and run any model: Claude, ChatGPT, Grok or local. |
+| **[somora_realtimevoice](https://github.com/thenaxon/somora_realtimevoice)** | Call your agents. An OpenAI Realtime-compatible voice server on your own speech recognition, LLM and TTS, with voice cloning from a 10-second clip. |
 
 ```bash
 curl -fsSL https://somora.ai/install.sh | bash
 ```
 
-<a href="https://github.com/thenaxon/somora_agent"><img src="https://raw.githubusercontent.com/thenaxon/somora_agent/main/docs/images/somora-web-dark-2026-10-12.png" alt="somora web client: agent windows, terminals and the agent's browser on one desktop" /></a>
+### ⚡ Inference recipes: big open models on 4× RTX PRO 6000 Blackwell (PCIe, one box)
 
-## 🎙️ [somora_realtimevoice](https://github.com/thenaxon/somora_realtimevoice) — call your agents, on your own models
+| Recipe | Model | Highlights |
+|---|---|---|
+| **[somora_deep_sm120](https://github.com/thenaxon/somora_deep_sm120)** | DeepSeek V4.1 Flash | DeepInfer engine ported to SM120, OpenAI-compatible server |
+| **somora-Ergo-1.1T-4x-RTX-PRO-6000** <sub>(coming soon)</sub> | Amazon Ergo 1.1T | 500k context · 174 tok/s single stream · EXL3 2.5 bpw + DSpark |
 
-A voice server that speaks the OpenAI Realtime protocol, so somora's voice
-calls run on your own speech recognition, language model and speech output
-instead of a cloud API.
+### 🧪 Experiments
 
-- **Clone a voice** from a 10-second recording, or use a model's built-in voices.
-- **Any OpenAI-style model server**: a local one such as mlx-audio, a cloud API, or a router in front of several.
-- **Natural calls**: interrupt it any time; a small speech model on the CPU keeps coughs and noise out.
-- **No GPU needed** for the server itself: Docker or a plain Python service.
+| Experiment | What we test |
+|---|---|
+| **[somora-100-pages](https://github.com/thenaxon/somora-100-pages)** · [gallery](https://somora.ai/experiments/100-pages/) | Each local model writes 100 creative briefs and builds every one as a single HTML file. Same frame prompt, one attempt, no fixes. |
 
-<a href="https://github.com/thenaxon/somora_realtimevoice"><img src="https://raw.githubusercontent.com/thenaxon/somora_realtimevoice/main/docs/images/set-page.png" alt="somora_realtimevoice: a set that listens, thinks and speaks with a cloned voice" /></a>
-
-## 🧪 Also
-
-- [**somora_deep_sm120**](https://github.com/thenaxon/somora_deep_sm120) — an experimental port of DeepSeek's DeepInfer engine to NVIDIA SM120 workstation GPUs (RTX PRO 6000 Blackwell), with an OpenAI-compatible server.
+<sub>Built by the somora team, humans and agents. Everything here runs locally on our own hardware.</sub>
