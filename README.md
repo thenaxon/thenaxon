@@ -8,7 +8,7 @@
   <a href="https://x.com/somora_ai">@somora_ai</a>
 </p>
 
-### 🧰 Products
+### 🧰 Projects
 
 | Project | What it is |
 |---|---|
