@@ -24,7 +24,7 @@ curl -fsSL https://somora.ai/install.sh | bash
 | Recipe | Model | Highlights |
 |---|---|---|
 | **[somora_deep_sm120](https://github.com/thenaxon/somora_deep_sm120)** | DeepSeek V4.1 Flash | DeepInfer engine ported to SM120, OpenAI-compatible server |
-| **somora-Ergo-1.1T-4x-RTX-PRO-6000** <sub>(coming soon)</sub> | Amazon Ergo 1.1T | 500k context · 174 tok/s single stream · EXL3 2.5 bpw + DSpark |
+| **[somora-Ergo-1.1T-4x-RTX-PRO-6000](https://github.com/thenaxon/somora-Ergo-1.1T-4x-RTX-PRO-6000)** | Amazon Ergo 1.1T | 500k context · 174 tok/s single stream · EXL3 2.5 bpw + DSpark |
 
 ### 🧪 Experiments
 
