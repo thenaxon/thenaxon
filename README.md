@@ -34,6 +34,7 @@ Big open models on 4× RTX PRO 6000 Blackwell (PCIe, one box).
 | Experiment | What we test |
 |---|---|
 | **[somora-100-pages](https://github.com/thenaxon/somora-100-pages)** · [gallery](https://somora.ai/experiments/100-pages/) | Each local model writes 100 creative briefs and builds every one as a single HTML file. Same frame prompt, one attempt, no fixes. |
+| **[somora-cerebro-build](https://github.com/thenaxon/somora-cerebro-build)** · [videos](https://somora.ai/experiments/cerebro-build/) | Three frontier and five local models each build our AI server Cerebro as a one-shot 3D animation with sound. Highest reasoning level, no tools, one attempt. |
 
 ### 🖥️ The lab
 
